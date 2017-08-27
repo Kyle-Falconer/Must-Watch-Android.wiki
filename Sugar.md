@@ -18,7 +18,7 @@ When defining the `id`:
    
     Examples:
     * "clover honey" -> `HONEY__CLOVER`
-    * "Welch's Grape Juice" -> `WELCHS_GRAPE_JUICE`
+    * "red currant" -> `CURRANT__RED`
     * "maple sap" -> `MAPLE_SAP`
 1. Ensure the `id` chosen is unique among the other `Sugar` definitions. This value is used as the primary key in the database table.
 2. Add an entry in the string resources file at `Must-Watch-Android/app/src/main/res/values/strings.xml`, using the `Sugar`'s `id` value as the `name` attribute, and the XML node's value as the human-readable string:
