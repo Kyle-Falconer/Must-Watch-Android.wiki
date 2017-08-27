@@ -49,6 +49,8 @@ Take [Gunter's Pure Clover Honey](https://www.amazon.com/Gunters-Pure-Clover-Hon
 ## `density__kg_per_m3`
 Density can be measured using a hydrometer, or if you're lazy, then try to find it online.
 
+This value is used to convert from volume to mass for sugars that are viscous, like honey, that are commonly measured in both volume and mass units.
+
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=\rho_i
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=\rho_i=\frac{m_i}{V}
 [f3]: http://chart.apis.google.com/chart?cht=tx&chl=\rho_i=\frac{0.036}{0.240}
