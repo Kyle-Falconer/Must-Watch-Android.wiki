@@ -2,20 +2,20 @@ A Sugar is defined in JSON as follows:
 
 ```json
 {
-  "key": "CLOVER_HONEY",
+  "id": "CLOVER_HONEY",
   "combined_sugars_total_pct": 0.794,
   "density__kg_per_m3": 1.423
 }
 ```
 
-* `key` must be unique and also paired to the string resource name associated with this Sugar, for translation purposes. ([see below](#key))
+* `id` must be unique and also paired to the string resource name associated with this Sugar, for translation purposes. ([see below](#key))
 * `combined_sugars_total_pct` is the total amount of sugar percent by volume or by mass ([see below](#combined_sugars_total_pct))
 * `density__kg_per_m3`, optional, is the [density][a4] of the sugar, as mass per unit volume: ![f9] ([see below](#density__kg_per_m3))
 
-## `key`
-When defining the key:
+## `id`
+When defining the `id`:
 1. Ensure it is unique among the other `Sugar` definitions. This value is used as the primary key in the database table.
-2. Add an entry in the string resources file at `Must-Watch-Android/app/src/main/res/values/strings.xml`, using the `Sugar`'s `key` value as the `name` attribute, and the XML node's value as the human-readable string:
+2. Add an entry in the string resources file at `Must-Watch-Android/app/src/main/res/values/strings.xml`, using the `Sugar`'s `id` value as the `name` attribute, and the XML node's value as the human-readable string:
     ```xml
     <string name="CLOVER_HONEY">clover honey</string>
     ```
